@@ -45,7 +45,7 @@ We check a sample of labels by hand and report the error rate.
 | --- | --- | --- |
 | Yanis Senovic | Project leader | question, BI decision, Python environment, data description, label check, error analysis, demo video, submission |
 | Luc Simon | Developer | data collection and cleaning, labels, baseline, dashboard, slides file |
-| Aloys Mangin | Documentation | ETL diagram, final report, AI use disclosure, contributions record |
+| Aloys Mangin | Documentation | ETL diagram, final report, contributions record |
 
 ## Plan and tasks
 
@@ -76,7 +76,7 @@ We track the work as 26 issues in our team repository. Each one has a single own
 
 - Week 2: draw the data model and ETL diagram
 - Week 3: review the slides and rehearse (with Yanis)
-- Week 4: write the final report, the AI use disclosure and the contributions record; collect the supporting files
+- Week 4: write the final report and the contributions record; collect the supporting files
 
 ## Code and reproducibility
 
@@ -108,7 +108,7 @@ On Windows, run `.venv\Scripts\activate` instead of the `source` line. `requirem
 - [ ] Source code and run instructions
 - [ ] Presentation slides (week 15)
 - [ ] Demo video
-- [ ] Final report, with AI use disclosure and contributions record
+- [ ] Final report, with the contributions record
 
 ## Data and licensing
 
