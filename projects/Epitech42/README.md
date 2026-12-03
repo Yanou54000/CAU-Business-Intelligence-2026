@@ -80,7 +80,7 @@ We track the work as 26 issues in our team repository. Each one has a single own
 
 ## Code and reproducibility
 
-The analysis code will land here before the final deadline. For now this folder has the Python environment and the empty project folders.
+The pipeline and the dashboard are in this folder. Full run instructions will come with the final submission.
 
 We use Python 3.14. Run this inside `projects/Epitech42`:
 
