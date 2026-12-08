@@ -101,13 +101,15 @@ On Windows, run `.venv\Scripts\activate` instead of the `source` line. `requirem
 | `dashboard/` | the Streamlit dashboard |
 | `docs/` | data description, method, ETL diagram |
 | `report/` | figures and the final report |
+| `slides/` | the week 15 presentation slides |
+| `demo/` | the dashboard demo video |
 
 ## Deliverables
 
 - [x] Proposal: this README
 - [ ] Source code and run instructions
-- [ ] Presentation slides (week 15)
-- [ ] Demo video
+- [x] Presentation slides (week 15): `slides/`
+- [x] Demo video: `demo/dashboard-demo.mp4`
 - [ ] Final report, with the contributions record
 
 ## Data and licensing
