@@ -1,6 +1,6 @@
 # Epitech42
 
-Business Intelligence — Fall 2026 · Chung-Ang University
+Business Intelligence, Fall 2026 · Chung-Ang University
 
 **Steam update impact dashboard**
 
@@ -16,11 +16,11 @@ We use public Steam pages, with no account and no personal data. For each game w
 
 | Game | Months of data | Reviews | Positive |
 | --- | --- | --- | --- |
-| Stardew Valley | 130 | 957,924 | 98.1% |
-| Terraria | 187 | 1,351,950 | 97.2% |
-| Cyberpunk 2077 | 72 | 971,445 | 84.4% |
-| No Man's Sky | 124 | 335,386 | 80.5% |
-| Helldivers 2 | 34 | 920,205 | 61.2% |
+| Stardew Valley | 130 | 957,967 | 98.1% |
+| Terraria | 187 | 1,351,975 | 97.2% |
+| Cyberpunk 2077 | 72 | 971,526 | 84.4% |
+| No Man's Sky | 124 | 335,391 | 80.5% |
+| Helldivers 2 | 34 | 920,252 | 61.2% |
 
 We checked these figures on 17 November 2026. We left Deadlock out because Steam shows no review data for it.
 
@@ -36,7 +36,7 @@ We check a sample of labels by hand and report the error rate.
 
 ### Main results
 
-- After a big update, 70% of the months got more reviews than the trend predicted (median +54%, 61 big updates). After patch months: 42% (median -9%, 55 months).
+- After a big update, 70% of the months got more reviews than the trend predicted (median +54%, 61 big update months). After patch months: 42% (median -9%, 55 months).
 - Months with no update land above the trend 50% of the time, so the method does not invent rises. The gap between big updates and those months is very unlikely to be luck (p = 0.0005).
 - On updates from 2022 on, which the advice never saw, studios that did what it would have said beat the trend 68% of the time, against 39% for the others.
 - The share of positive reviews barely moves (median -0.1 points after big updates). Big updates bring players back; they don't change what players think of the game.
@@ -44,7 +44,7 @@ We check a sample of labels by hand and report the error rate.
 
 ### Limits
 
-- The numbers are monthly, so we see big updates but not small patches.
+- The numbers are monthly, so the short effect of a small patch disappears in the month's total.
 - A change after an update does not prove the update caused it. Sales, seasons and review bombing also move reviews.
 - Only players who write reviews are counted.
 

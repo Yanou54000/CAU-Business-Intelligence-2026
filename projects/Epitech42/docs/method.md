@@ -1,6 +1,6 @@
 # Method
 
-The pipeline has four steps. Each one is a file in `src/`.
+The pipeline has five steps. Each one is a file in `src/`.
 
 ## 1. Clean the data (`clean.py`)
 
@@ -66,7 +66,11 @@ Ordinary months are all the months of the same game with no major update, patch 
 
 One chart per game (share of positive reviews and review counts by month, with a green line for each major update) and one summary chart, all saved in `report/figures/`.
 
-## First results (snapshot of 17 November 2026)
+## 5. Recommend what to ship next (`recommend.py`)
+
+For each game, `recommend.py` estimates the change to expect after a big update and after patches, and recommends the stronger option with a range. It then tests the advice on months with no update, on shuffled data, on updates from 2022 on and on a game it never saw. Details and results are in `docs/recommendation.md`.
+
+## Results (snapshot of 17 November 2026)
 
 - 61 major update months and 55 patch-only months can be compared.
 - Reviews were above the trend after 43 of the 61 major update months (70%), with a median of +54%. After patch-only months it was 23 of 55 (42%), with a median of -9%.

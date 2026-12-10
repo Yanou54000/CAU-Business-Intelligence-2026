@@ -24,7 +24,7 @@ Steam gives review counts by month, so the whole analysis works month by month.
 
 ## Sales and seasons
 
-Steam runs big seasonal sales in summer and in winter, and studios often put a game on discount when a big update comes out. A sale brings new buyers, and new buyers write reviews. Part of the rise after an update can come from the price. Our data has no price history, so we cannot separate the two. A next step would be to mark the sale months and compare updates that came with a discount against updates that did not.
+Steam runs big seasonal sales in summer and in winter, and studios often put a game on discount when a big update comes out. A sale brings new buyers, and new buyers write reviews. Part of the rise after an update can come from the price. Our data has no price history, so we cannot fully separate the two. We did mark Steam's seasonal sale months (January, June, July, December): big updates in those months beat the trend 71% of the time (14 months), against 70% in other months, so the sale calendar does not explain the result. A discount outside those months would still go unseen.
 
 Seasons work the same way. People play more over the holidays, and a straight line through the six months before an update does not know that. The course's seasonal-naive baseline (repeat the value of the same month the year before) could serve as a second reference.
 
@@ -44,7 +44,7 @@ The five games are big successes with many reviews and years of updates. That is
 
 - The announcements come from the official Steam Web API. The monthly review counts come from a public Steam page that has no documentation. Steam can change it or remove it at any time. We saved a dated snapshot (17 November 2026), so the analysis can be rerun on the same data.
 - We keep no personal data: monthly counts and post titles only, with no user names and no review texts.
-- The dashboard runs on a laptop and reads the saved snapshot. A studio using it day to day would depend on that undocumented page and could lose its data without warning.
+- The dashboard runs on a laptop and reads the saved snapshot. The "Any Steam game" page is the exception: it asks Steam live, so its numbers change from day to day and our tests do not cover them. A studio using it day to day would depend on that undocumented page and could lose its data without warning.
 
 ## What we can and cannot claim
 
