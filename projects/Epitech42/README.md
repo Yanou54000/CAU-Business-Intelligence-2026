@@ -80,14 +80,30 @@ We track the work as 26 issues in our team repository. Each one has a single own
 
 ## Code and reproducibility
 
-The pipeline and the dashboard are in this folder. Full run instructions will come with the final submission. A short video of the dashboard is in `demo/dashboard-demo.mp4`.
+The pipeline and the dashboard are in this folder. A short video of the dashboard is in `demo/dashboard-demo.mp4`.
 
-We use Python 3.14. Run this inside `projects/Epitech42`:
+### Run it
+
+We use Python 3.14. Run every command inside `projects/Epitech42`.
+
+1. Install:
 
 ```
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
+```
+
+2. Run the pipeline. It reads the latest snapshot in `data/raw/` and rebuilds the tables in `data/processed/` and the figures in `report/figures/`. It needs no internet connection:
+
+```
+python src/pipeline.py
+```
+
+3. Start the dashboard. It opens in your browser at http://localhost:8501:
+
+```
+streamlit run dashboard/app.py
 ```
 
 On Windows, run `.venv\Scripts\activate` instead of the `source` line. `requirements.txt` pins the versions we tested with, and git ignores the `.venv` folder.
