@@ -117,6 +117,21 @@ streamlit run dashboard/app.py
 
 On Windows, run `.venv\Scripts\activate` instead of the `source` line. `requirements.txt` pins the versions we tested with, and git ignores the `.venv` folder.
 
+The processed tables are already in the repository, so you can skip step 2 if you only want to look at the dashboard. The pipeline takes about ten seconds. Stop the dashboard with Ctrl+C.
+
+### Get newer data
+
+```
+python src/collect.py
+python src/pipeline.py
+```
+
+`collect.py` downloads the five games from Steam again into a new folder, `data/raw/<today>/`. It never overwrites an older folder. `pipeline.py` uses the most recent folder, or the one you give it: `python src/pipeline.py data/raw/2026-11-17`. Every number in this README comes from the 17 November snapshot, so newer data will give slightly different results.
+
+### Check the labels by hand
+
+`python src/check_labels.py score` compares our hand labels in `data/label_check.csv` with the labels from the rules and prints the error rate. `python src/check_labels.py sample` draws a new sample of 50 announcements, but only after you delete the old file. The results are in `docs/label-check.md`.
+
 | Folder | What goes in it |
 | --- | --- |
 | `config/` | the list of games and the labelling rules |

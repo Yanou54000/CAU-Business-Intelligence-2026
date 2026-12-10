@@ -26,7 +26,7 @@ To judge whether a gap is big, we compute the same gap for every month of the ga
 
 ## What we found
 
-The second case. After a big update, 70% of the months got more reviews than the trend predicted (median +54%, over 61 big updates), against 42% after patch months (median -9%). The share of positive reviews barely moves either way (median -0.1 points after big updates). So big updates bring players back, but they don't change what players think of the game.
+The second case. After a big update, 70% of the months got more reviews than the trend predicted (median +54%, over 61 big update months), against 42% after patch months (median -9%). The share of positive reviews barely moves either way (median -0.1 points after big updates). So big updates bring players back, but they don't change what players think of the game.
 
 ## What it does not answer
 
