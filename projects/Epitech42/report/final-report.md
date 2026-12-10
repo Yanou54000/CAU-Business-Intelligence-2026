@@ -206,7 +206,11 @@ Details in `report/error-analysis.md`.
 
 **Next steps:** mark the sale months to separate sales from updates; add the seasonal-naive baseline; fix the Helldivers 2 labels and rerun with corrected labels; analyse review text if it becomes available.
 
-## 7. References
+## 7. Use of AI tools
+
+We used Claude (Anthropic) to help us write the documents of this project and to help us write the code. The research question, the choice of games, the method and the conclusions are ours. The team read, ran and checked everything before adding it to the repository.
+
+## 8. References
 
 1. Steam review histogram: `https://store.steampowered.com/appreviewhistogram/<appid>` (undocumented). Accessed 17 November 2026.
 2. Steam Web API, ISteamNews/GetNewsForApp v2: `https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/`. Accessed 17 November 2026.
@@ -229,10 +233,11 @@ Every piece of work below is a commit in the course repository (`projects/Epitec
 | Research question and BI decision | `3179bcb`, `434a129` |
 | Hand check of 50 labels | `4c92ae5` |
 | Error analysis and limits | `4701efc` |
-| Demo video | `c842ecc` |
+| Demo video | `c842ecc`, `9993047` |
 | Week 15 slides (added to the repository) | `d42a305`, `ad2e1f7`, `bcf7d84` |
 | Run instructions (newer data and label check) | `a79f7ef` |
 | Task plan update | `9d7a35d` |
+| Text fixes in README, method and error analysis | `0818c5f` |
 | New dashboard built around the recommendation (six pages) | written by Yanis, added to the course folder by Aloys in `ec841b0` |
 
 ### Luc Simon, developer
@@ -256,11 +261,12 @@ Every piece of work below is a commit in the course repository (`projects/Epitec
 | Data model and ETL pipeline diagram | `8560c32` |
 | Yanis's new dashboard copied into the course folder and checked (all six pages run) | `ec841b0` |
 | Final report and contributions record | this file |
+| ETL diagram updated with the recommendation step | this commit |
 
 ### Commits per person
 
 | | Yanis | Luc | Aloys |
 | --- | --- | --- | --- |
-| Commits in `projects/Epitech42`, this report included | 15 | 12 | 3 |
+| Commits in `projects/Epitech42`, this report included | 17 | 12 | 4 |
 
 This counts commits, not hours, and commits differ in size: building the pipeline and the dashboard took far longer than setting up the folders.
