@@ -8,7 +8,7 @@ Business Intelligence — Fall 2026 · Chung-Ang University
 
 For five Steam games, how do the number of reviews and the share of positive reviews change after a major update, compared with each game's usual trend?
 
-A producer or community manager at a game studio could use the answer when choosing what to ship next: a big content update or smaller patches. The dashboard shows how players reacted to past updates of five games. It can't tell a studio which update to make next.
+A producer or community manager at a game studio could use the answer when choosing what to ship next: a big content update or smaller patches. For each game, the dashboard recommends what to ship next and says what to expect, with the tests that show how far the advice can be trusted. It also shows how players reacted to past updates of the five games.
 
 ### Data
 
@@ -30,8 +30,17 @@ We checked these figures on 17 November 2026. We left Deadlock out because Steam
 2. Label it as a major update, a patch or other, using its title.
 3. Compare the months before and after each major update.
 4. Compare with a baseline: the game's review trend without an update.
+5. Recommend the update type that did better in the past, for this game and across all five, and test the advice on months with no update, against chance and on later updates it never saw.
 
 We check a sample of labels by hand and report the error rate.
+
+### Main results
+
+- After a big update, 70% of the months got more reviews than the trend predicted (median +54%, 61 big updates). After patch months: 42% (median -9%, 55 months).
+- Months with no update land above the trend 50% of the time, so the method does not invent rises. The gap between big updates and those months is very unlikely to be luck (p = 0.0005).
+- On updates from 2022 on, which the advice never saw, studios that did what it would have said beat the trend 68% of the time, against 39% for the others.
+- The share of positive reviews barely moves (median -0.1 points after big updates). Big updates bring players back; they don't change what players think of the game.
+- The direction holds, the exact size of the effect does not, so the dashboard gives a range. Details in `docs/recommendation.md`.
 
 ### Limits
 
@@ -115,7 +124,7 @@ On Windows, run `.venv\Scripts\activate` instead of the `source` line. `requirem
 | `data/raw/` | dated snapshots of the Steam data |
 | `data/processed/` | monthly tables built from a snapshot |
 | `dashboard/` | the Streamlit dashboard |
-| `docs/` | data description, method, ETL diagram |
+| `docs/` | data description, method, ETL diagram, recommendation and its tests |
 | `report/` | figures and the final report |
 | `slides/` | the week 15 presentation slides |
 | `demo/` | the dashboard demo video |

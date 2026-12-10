@@ -10,7 +10,7 @@ A producer or community manager at a game studio, when the team has to choose wh
 
 ## What they decide
 
-We don't pick the next update for them. The dashboard shows how players reacted to past updates of five well known games. With it, the person deciding can see what usually happens to review volume and to the share of positive reviews after a big update, and after a month of patches.
+The dashboard recommends one of the two for each game, with the change in reviews to expect and the usual range around it. It also shows how players reacted to past updates of five well known games, so the person deciding can see what usually happened to review volume and to the share of positive reviews after a big update, and after a month of patches. The final call stays with them: the advice is about player reaction, not about cost or the roadmap. How the advice is built and tested is in [recommendation.md](recommendation.md).
 
 ## What we compare against
 
@@ -23,6 +23,10 @@ To judge whether a gap is big, we compute the same gap for every month of the ga
 - Volume and positive share both above the trend after major updates, and more often than after patch months: big updates look worth it for how players react.
 - Only volume above the trend: big updates bring players back, but they don't change what players think of the game.
 - Nothing moves: the choice has to rest on something else, like cost or the roadmap.
+
+## What we found
+
+The second case. After a big update, 70% of the months got more reviews than the trend predicted (median +54%, over 61 big updates), against 42% after patch months (median -9%). The share of positive reviews barely moves either way (median -0.1 points after big updates). So big updates bring players back, but they don't change what players think of the game.
 
 ## What it does not answer
 
