@@ -8,6 +8,7 @@ from clean import announcements_table, monthly_table
 from figures import make_figures
 from impact import game_impact
 from labels import load_rules
+from recommend import all_months, recommend, validate
 
 ROOT = Path(__file__).resolve().parent.parent
 PROCESSED = ROOT / "data" / "processed"
@@ -46,7 +47,7 @@ def main():
     PROCESSED.mkdir(parents=True, exist_ok=True)
     order = [g["appid"] for g in json.loads((ROOT / "config" / "games.json").read_text())]
     paths = sorted(folder.glob("*.json"), key=lambda p: order.index(int(p.stem)) if int(p.stem) in order else len(order))
-    news, impacts, baselines = [], [], []
+    news, impacts, baselines, months = [], [], [], []
     for path in paths:
         game = json.loads(path.read_text())
         monthly, n, impact, baseline = process(game, rules)
@@ -54,6 +55,7 @@ def main():
         news.append(n)
         impacts.append(impact)
         baselines.append(baseline)
+        months.append(all_months(monthly, n))
         counts = n["label"].value_counts()
         print(f"{game['name']}: {len(monthly)} months, {counts.get('major', 0)} major, "
               f"{counts.get('patch', 0)} patch, {len(impact)} update months compared")
@@ -61,6 +63,16 @@ def main():
     pd.concat(impacts).to_csv(PROCESSED / "impact.csv", index=False)
     pd.DataFrame(baselines).to_csv(PROCESSED / "baseline.csv", index=False)
     (PROCESSED / "snapshot.txt").write_text(folder.name + "\n")
+    months = pd.concat(months)
+    months.to_csv(PROCESSED / "months.csv", index=False)
+    results, test = validate(months)
+    test.to_csv(PROCESSED / "backtest.csv", index=False)
+    (PROCESSED / "validation.json").write_text(json.dumps(results, indent=2) + "\n")
+    advice = [recommend(months, game, results["lambda"]) for game in months["game"].unique()]
+    (PROCESSED / "recommendations.json").write_text(json.dumps(advice, indent=2) + "\n")
+    print(f"Recommendation checked: lambda {results['lambda']}, placebo months above the trend "
+          f"{results['groups']['none (placebo)']['above_trend']:.0%}, p value major vs none "
+          f"{results['permutation']['major_vs_none']['p_value']:.4f}")
     make_figures(PROCESSED, ROOT / "report" / "figures")
     print(f"Snapshot {folder.name} processed into {PROCESSED.relative_to(ROOT)}")
 
